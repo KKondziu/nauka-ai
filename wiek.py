@@ -3,9 +3,9 @@ wiek = 35
 dni = wiek * 365
 tygodni = dni//7
 
-print("Cześć, ", imie)
+print("Hej, ", imie)
 print("Żyjesz około", dni, "dni")
-print("Cześć, ", imie)
+print("Hej, ", imie)
 print("Żyjesz około", tygodni, "tygodni")
 
 import numpy as np
